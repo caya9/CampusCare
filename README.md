@@ -306,7 +306,7 @@ Pengujian dilakukan dengan membuka halaman-halaman aplikasi dan memeriksa alur p
 
 ## 12. Dokumentasi Video
 
-Link video demonstrasi (YouTube):
+Link video demonstrasi (YouTube): **[Tambahkan link video di sini]**
 
 Video demonstrasi disarankan memperlihatkan proses login, pembuatan pengaduan oleh mahasiswa, pemantauan riwayat atau status, serta pengelolaan laporan dari sisi petugas.
 
@@ -319,5 +319,5 @@ Jika dosen memerlukan akun untuk mencoba fitur yang membutuhkan login, tambahkan
 ## 14. Penutup
 
 CampusCare dikembangkan sebagai sarana digital untuk mendukung proses pengaduan fasilitas kampus. Dengan adanya portal mahasiswa dan panel petugas, proses penyampaian laporan, pemantauan, dan pengelolaan pengaduan diharapkan menjadi lebih terstruktur dan mudah diakses.
-#   C a m p u s C a r e  
- 
+
+
