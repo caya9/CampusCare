@@ -28,11 +28,7 @@ Berdasarkan struktur proyek dan dokumentasi implementasi, aplikasi menggunakan t
 
 ## 4. Demo Aplikasi
 
-Aplikasi dapat diakses melalui tautan berikut:
-
-**[Buka Demo CampusCare](https://campuscaree.42web.io/)**
-
-### Akun Demo
+## akun demo
 
 Gunakan akun berikut untuk mencoba aplikasi melalui website demo:
 
