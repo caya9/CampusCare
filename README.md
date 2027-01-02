@@ -28,14 +28,9 @@ Berdasarkan struktur proyek dan dokumentasi implementasi, aplikasi menggunakan t
 
 ## 4. Demo Aplikasi
 
-## akun demo
+## Untuk membuka website  melalui link
 
-Gunakan akun berikut untuk mencoba aplikasi melalui website demo:
-
-| Peran | Username / NIM | Password |
-|---|---|---|
-| Mahasiswa | `312510197` | `Chaya090907` |
-| Admin / Petugas | `ADMIN001` | `Admin123!` |
+campuscaree.42web.io
 
 **Catatan keamanan:** akun di atas merupakan kredensial untuk keperluan demonstrasi. Jangan gunakan password yang sama dengan akun pribadi atau akun penting lainnya. Jika repository GitHub dibuat publik, pertimbangkan mengganti password demo secara berkala karena informasi ini dapat dilihat siapa saja.
 
@@ -300,19 +295,7 @@ Langkah umum untuk menjalankan project PHP dan MySQL secara lokal:
 
 Pengujian dilakukan dengan membuka halaman-halaman aplikasi dan memeriksa alur penggunaan berdasarkan peran mahasiswa dan petugas. Screenshot pada bagian dokumentasi memperlihatkan tampilan halaman utama, formulir pengaduan, pengelolaan laporan, data teknisi, notifikasi, rating, serta struktur proyek dan database.
 
-## 12. Dokumentasi Video
-
-Link video demonstrasi (YouTube): **[Tambahkan link video di sini]**
-
-Video demonstrasi disarankan memperlihatkan proses login, pembuatan pengaduan oleh mahasiswa, pemantauan riwayat atau status, serta pengelolaan laporan dari sisi petugas.
-
-## 13. Informasi Akun Demo
-
-Username dan password: **belum dicantumkan**.
-
-Jika dosen memerlukan akun untuk mencoba fitur yang membutuhkan login, tambahkan kredensial akun demo yang memang sudah dibuat dan dapat digunakan. Jangan memasukkan password pribadi atau kredensial administrator utama ke repository publik.
-
-## 14. Penutup
+## 12. Penutup
 
 CampusCare dikembangkan sebagai sarana digital untuk mendukung proses pengaduan fasilitas kampus. Dengan adanya portal mahasiswa dan panel petugas, proses penyampaian laporan, pemantauan, dan pengelolaan pengaduan diharapkan menjadi lebih terstruktur dan mudah diakses.
 
